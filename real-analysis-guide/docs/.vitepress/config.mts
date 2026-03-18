@@ -30,16 +30,44 @@ const realAnalysisItems = [
   { text: "Regla de L'Hopital", link: "/analisis-real/regla-de-lhopital" }
 ];
 
+const mathematicalAnalysisItems = [
+  { text: "Mapa del bloque", link: "/analisis-matematico/" },
+  { text: "Espacios metricos", link: "/analisis-matematico/espacios-metricos" },
+  { text: "Bolas abiertas en metricos", link: "/analisis-matematico/bolas-abiertas-metricos" },
+  { text: "Conjuntos abiertos en metricos", link: "/analisis-matematico/conjuntos-abiertos-metricos" },
+  { text: "Topologia de espacios metricos", link: "/analisis-matematico/topologia-espacios-metricos" },
+  { text: "Convergencia en metricos", link: "/analisis-matematico/convergencia-sucesiones-metricas" },
+  { text: "Puntos de acumulacion y clausura", link: "/analisis-matematico/puntos-acumulacion-clausura" },
+  { text: "Frontera en metricos", link: "/analisis-matematico/frontera-conjuntos-metricos" },
+  { text: "Sucesiones de Cauchy en metricos", link: "/analisis-matematico/sucesiones-cauchy-metricos" },
+  { text: "Completitud", link: "/analisis-matematico/completitud-espacios-metricos" },
+  { text: "Espacios separables", link: "/analisis-matematico/espacios-separables" },
+  { text: "Teorema de Baire", link: "/analisis-matematico/teorema-baire" },
+  { text: "Teorema de Lindelof", link: "/analisis-matematico/teorema-lindelof" },
+  { text: "Espacios normados", link: "/analisis-matematico/espacios-normados" },
+  { text: "Sucesiones en normados", link: "/analisis-matematico/sucesiones-espacios-normados" },
+  { text: "Convexidad en normados", link: "/analisis-matematico/convexidad-espacios-normados" },
+  { text: "Continuidad en metricos", link: "/analisis-matematico/continuidad-epsilon-delta-metricos" },
+  { text: "Funciones separadoras", link: "/analisis-matematico/funciones-separadoras-puntos" },
+  { text: "Homeomorfismos e isometrias", link: "/analisis-matematico/homeomorfismos-isometrias" },
+  { text: "Continuidad uniforme en metricos", link: "/analisis-matematico/continuidad-uniforme-metricos" },
+  { text: "Compacidad en metricos", link: "/analisis-matematico/compacidad-espacios-metricos" },
+  { text: "Bolzano-Weierstrass en metricos", link: "/analisis-matematico/bolzano-weierstrass-metricos" },
+  { text: "Heine-Borel en metricos", link: "/analisis-matematico/heine-borel-metrico" },
+  { text: "Borel-Lebesgue completo", link: "/analisis-matematico/borel-lebesgue-completo" }
+];
+
 export default defineConfig({
   lang: "es-MX",
-  title: "Guia de Analisis Real",
-  description: "Guia rigurosa y guiada de analisis real para estudio autodidacta.",
+  title: "Guia de Analisis",
+  description: "Guia rigurosa y guiada de analisis real y analisis matematico para estudio autodidacta.",
   cleanUrls: true,
   themeConfig: {
     nav: [
       { text: "Inicio", link: "/" },
       { text: "Metodologia", link: "/metodologia" },
-      { text: "Analisis real", link: "/analisis-real/principio-del-supremo" }
+      { text: "Analisis real", link: "/analisis-real/principio-del-supremo" },
+      { text: "Analisis matematico", link: "/analisis-matematico/" }
     ],
     sidebar: [
       {
@@ -49,6 +77,10 @@ export default defineConfig({
       {
         text: "Analisis real",
         items: realAnalysisItems
+      },
+      {
+        text: "Analisis matematico",
+        items: mathematicalAnalysisItems
       }
     ],
     outline: {

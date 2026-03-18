@@ -2,9 +2,9 @@
 
 ## Objetivo del proyecto
 
-Construir una guia web de **Analisis Real** en espanol tecnico claro, con rigor formal guiado, publicada con `VitePress` y servida en Docker.
+Construir una guia web de **Analisis Real** y, a continuacion, de **Analisis Matematico** en espanol tecnico claro, con rigor formal guiado, publicada con `VitePress` y servida en Docker.
 
-La meta inmediata no es abrir nuevos bloques de matematicas, sino **cerrar por completo Analisis Real**. Solo despues de eso se pasa a `Analisis Matematico` u otros bloques que el usuario indique.
+La prioridad inmediata sigue siendo **cerrar por completo Analisis Real**. Una vez hecho eso, la expansion natural es `Analisis Matematico` con espacios metricos, normados y teoremas estructurales.
 
 ## Estado actual
 
@@ -21,6 +21,58 @@ La meta inmediata no es abrir nuevos bloques de matematicas, sino **cerrar por c
   - `docs/analisis-real/principio-del-supremo.md`
 - Tema completo:
   - `docs/analisis-real/sucesiones.md`
+- Tema completo:
+  - `docs/analisis-real/convergencia-de-sucesiones.md`
+- Tema completo:
+  - `docs/analisis-real/sucesiones-acotadas.md`
+- Tema completo:
+  - `docs/analisis-real/operaciones-con-sucesiones.md`
+- Tema completo:
+  - `docs/analisis-real/subsucesiones.md`
+- Tema completo:
+  - `docs/analisis-real/sucesiones-de-cauchy.md`
+- Tema completo:
+  - `docs/analisis-real/bolzano-weierstrass.md`
+- Tema completo:
+  - `docs/analisis-real/series.md`
+- Tema completo:
+  - `docs/analisis-real/series-geometricas.md`
+- Tema completo:
+  - `docs/analisis-real/criterios-comparacion-condensacion.md`
+- Tema completo:
+  - `docs/analisis-real/criterios-cauchy-raiz.md`
+- Tema completo:
+  - `docs/analisis-real/topologia-recta-real.md`
+- Tema completo:
+  - `docs/analisis-real/compacidad.md`
+- Tema completo:
+  - `docs/analisis-real/conexidad.md`
+- Tema completo:
+  - `docs/analisis-real/limites-epsilon-delta.md`
+- Tema completo:
+  - `docs/analisis-real/limites-laterales.md`
+- Tema completo:
+  - `docs/analisis-real/continuidad.md`
+- Tema completo:
+  - `docs/analisis-real/continuidad-uniforme.md`
+- Tema completo:
+  - `docs/analisis-real/derivada.md`
+- Tema completo:
+  - `docs/analisis-real/reglas-de-derivacion.md`
+- Tema completo:
+  - `docs/analisis-real/regla-de-la-cadena.md`
+- Tema completo:
+  - `docs/analisis-real/regla-de-lhopital.md`
+- Tema completo:
+  - `docs/analisis-real/integral-de-riemann.md`
+- Tema completo:
+  - `docs/analisis-real/funciones-riemann-integrables.md`
+- Tema completo:
+  - `docs/analisis-real/integral-definida.md`
+- Mapa inicial del siguiente bloque:
+  - `docs/analisis-matematico/index.md`
+- Tema completo:
+  - `docs/analisis-matematico/espacios-metricos.md`
 
 ### Publicacion actual
 
@@ -113,30 +165,40 @@ Trabajar **tema por tema** y no avanzar al siguiente sin cerrar el actual.
 
 Orden pendiente:
 
-1. Convergencia de sucesiones
-2. Sucesiones acotadas
-3. Operaciones con sucesiones
-4. Subsucesiones
-5. Sucesiones de Cauchy
-6. Bolzano-Weierstrass
-7. Series
-8. Series geometricas
-9. Criterios de comparacion y condensacion
-10. Criterios de Cauchy y de la raiz
-11. Topologia de la recta real
-12. Compacidad
-13. Conexidad
-14. Limites epsilon-delta
-15. Continuidad
-16. Continuidad uniforme
-17. Limites laterales
-18. Integral de Riemann
-19. Funciones Riemann integrables
-20. Integral definida
-21. Derivada
-22. Reglas de derivacion
-23. Regla de la cadena
-24. Regla de L'Hopital
+1. ~~Bolzano-Weierstrass~~ (completo)
+2. ~~Series~~ (completo)
+3. ~~Series geometricas~~ (completo)
+4. ~~Criterios de comparacion y condensacion~~ (completo)
+5. ~~Criterios de Cauchy y de la raiz~~ (completo)
+6. ~~Topologia de la recta real~~ (completo)
+7. ~~Compacidad~~ (completo)
+8. ~~Conexidad~~ (completo)
+9. ~~Limites epsilon-delta~~ (completo)
+10. ~~Continuidad~~ (completo)
+11. ~~Continuidad uniforme~~ (completo)
+12. ~~Limites laterales~~ (completo)
+13. ~~Integral de Riemann~~ (completo)
+14. ~~Funciones Riemann integrables~~ (completo)
+15. ~~Integral definida~~ (completo)
+16. ~~Derivada~~ (completo)
+17. ~~Reglas de derivacion~~ (completo)
+18. ~~Regla de la cadena~~ (completo)
+19. ~~Regla de L'Hopital~~ (completo)
+
+## Mapa futuro de Analisis Matematico
+
+Una vez cerrado Analisis Real, abrir el siguiente bloque en este orden:
+
+1. Espacios metricos.
+2. Convergencia de sucesiones en metricos.
+3. Sucesiones y criterios de Cauchy en metricos.
+4. Completitud y ejemplos clasicos como $\ell^1$.
+5. Bolas abiertas, abiertos, cerrados, clausura y frontera.
+6. Topologia de espacios metricos y puntos de acumulacion.
+7. Teorema de Baire en sus versiones basicas.
+8. Espacios separables y teorema de Lindelof.
+9. Continuidad, continuidad uniforme, homeomorfismos e isometrias.
+10. Teoremas de Bolzano-Weierstrass, Heine-Borel y variantes segun el contexto.
 
 ## Criterio de cierre por tema
 
@@ -200,6 +262,8 @@ docker run -d --name guia-analisis-real -p 31416:80 guia-analisis-real
 
 Continuar con:
 
-- `docs/analisis-real/convergencia-de-sucesiones.md`
+**Analisis Real completado.** Fase 2: Analisis Matematico en curso.
 
-y dejarlo completo con el mismo nivel de detalle que `principio-del-supremo.md` y `sucesiones.md`.
+El siguiente tema es `docs/analisis-matematico/bolas-abiertas-metricos.md`
+
+siguiendo la plantilla operativa (15 ejercicios con soluciones completas).
